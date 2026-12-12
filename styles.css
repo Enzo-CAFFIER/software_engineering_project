@@ -199,6 +199,14 @@ body {
   flex: 1;
 }
 
+.card-img{
+  max-width:min(100%,300px);
+  height:auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  margin-bottom:5px;
+}
+
 .tag {
   display: inline-block;
   background-color: #e0f2fe;
@@ -267,6 +275,26 @@ body {
   flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 12px;
+}
+
+.destination-row {
+  display:flex;
+  gap: 2rem;
+  margin-bottom:30px;
+}
+
+.destination-column {
+  display:flex;
+  flex-direction:column;
+  gap: 1rem;
+
+}
+
+.destination-img{
+  max-width:50%;
+  height:auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
 }
 
 .detail-header h3 {
