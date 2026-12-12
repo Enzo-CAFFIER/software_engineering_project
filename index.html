@@ -1,20 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Travel website</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TripMatch — Travel Destination Search</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header>
+  <!-- Top Navigation with Home link -->
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" class="logo">TripMatch</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="#who-is-it-for">Who It's For</a></li>
+          <li><a href="#catalog">Destinations</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    </header>
-    <main>
+  <main>
+    <!-- Hero & Target Audience Description (SCRUM-10) -->
+    <section id="who-is-it-for" class="hero">
+      <div class="container">
+        <h1>Find the Right Travel Destination for Your Criteria</h1>
+        <p class="hero-subtitle">
+          Browse destinations, filter by budget and climate, and open each destination page for sights and local food.
+        </p>
+        <div class="audience-box">
+          <h2>Who Is TripMatch For?</h2>
+          <p>
+            <strong>TripMatch</strong> is designed for independent travelers in the inspiration or planning phase who have not yet decided where to go, as well as users who want to compare destinations by budget, climate, duration, and interests without browsing dozens of scattered blogs.
+          </p>
+        </div>
+      </div>
+    </section>
 
-    </main>
-    <footer>
+    <!-- Criteria Filter & Destination Catalog (SCRUM-8 & SCRUM-16) -->
+    <section id="catalog" class="section">
+      <div class="container">
+        <h2>Browse &amp; Filter Destinations</h2>
+        <p class="section-intro">Select a filter below, then click a destination to open its dedicated page.</p>
 
-    </footer>
+        <div class="filters-panel">
+          <!-- Budget Filter -->
+          <input type="radio" name="budget" id="budget-all" checked />
+          <input type="radio" name="budget" id="budget-medium" />
+          <input type="radio" name="budget" id="budget-high" />
+
+          <!-- Climate & Style Filter -->
+          <input type="radio" name="climate" id="climate-all" checked />
+          <input type="radio" name="climate" id="climate-nordic" />
+          <input type="radio" name="climate" id="climate-mild" />
+          <input type="radio" name="climate" id="climate-urban" />
+
+          <div class="filter-groups">
+            <div class="filter-group">
+              <span class="filter-label">Budget:</span>
+              <label for="budget-all" class="filter-btn">All</label>
+              <label for="budget-medium" class="filter-btn">Medium</label>
+              <label for="budget-high" class="filter-btn">High</label>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Climate &amp; Style:</span>
+              <label for="climate-all" class="filter-btn">All</label>
+              <label for="climate-nordic" class="filter-btn">Nordic &amp; Nature</label>
+              <label for="climate-mild" class="filter-btn">Mild &amp; Cultural</label>
+              <label for="climate-urban" class="filter-btn">Urban &amp; Dynamic</label>
+            </div>
+          </div>
+
+          <!-- Destination Cards Grid -->
+          <div class="cards-grid">
+            <!-- Kokkola Card -->
+            <article class="card" data-budget="medium" data-climate="nordic">
+              <div class="card-body">
+                <span class="tag">Finland</span>
+                <h3>Kokkola, Finland</h3>
+                <p class="card-summary">
+                  Peaceful coastal town on the Gulf of Bothnia with archipelago islands, wooden streets, and outdoor calm.
+                </p>
+                <ul class="meta-list">
+                  <li><strong>Budget:</strong> Medium</li>
+                  <li><strong>Climate:</strong> Nordic</li>
+                  <li><strong>Duration:</strong> 3–5 days</li>
+                </ul>
+                <a href="kokkola.html" class="btn">View Destination Page</a>
+              </div>
+            </article>
+
+            <!-- Paris Card -->
+            <article class="card" data-budget="high" data-climate="mild">
+              <div class="card-body">
+                <span class="tag">France</span>
+                <h3>Paris, France</h3>
+                <p class="card-summary">
+                  Iconic European city known for historic architecture, world-class museums, cafés, and pastries.
+                </p>
+                <ul class="meta-list">
+                  <li><strong>Budget:</strong> High</li>
+                  <li><strong>Climate:</strong> Mild / Temperate</li>
+                  <li><strong>Duration:</strong> 4–6 days</li>
+                </ul>
+                <a href="paris.html" class="btn">View Destination Page</a>
+              </div>
+            </article>
+
+            <!-- New York Card -->
+            <article class="card" data-budget="high" data-climate="urban">
+              <div class="card-body">
+                <span class="tag">USA</span>
+                <h3>New York, USA</h3>
+                <p class="card-summary">
+                  Fast-paced metropolis across five boroughs offering landmarks, diverse neighborhoods, shows, and street food.
+                </p>
+                <ul class="meta-list">
+                  <li><strong>Budget:</strong> High</li>
+                  <li><strong>Climate:</strong> Four-season continental</li>
+                  <li><strong>Duration:</strong> 5–7 days</li>
+                </ul>
+                <a href="new-york.html" class="btn">View Destination Page</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>TripMatch — Software Engineering Student Project · Built with HTML5 &amp; CSS3</p>
+    </div>
+  </footer>
 </body>
 </html>
